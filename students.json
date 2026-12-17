@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Aarav", 
+    "score": 78
+},
+  {
+    "name": "Diya",
+     "score": 92
+    },
+  {
+    "name": "Kabir",
+     "score": 65
+    },
+  {
+    "name": "Meera",
+     "score": 88
+    },
+  {
+    "name": "Rohan",
+     "score": 54
+    },
+  {
+    "name": "Sneha",
+     "score": 71
+    },
+  {
+    "name": "Vikram",
+     "score": "abc"
+    },
+  {
+    "name": "Anjali",
+     "score": null
+    }
+]
